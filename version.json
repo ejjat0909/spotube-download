@@ -1,7 +1,9 @@
 {
-    "version": "6.2.5",
+    "version": "6.2.7",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
     "notes": [
-        "No other changes since 6.2.4"
+        "Download formats are now M4A (AAC) and WebM (Opus), each with a short explanation",
+        "MP3 and FLAC are removed, because the app never converted audio and they always saved as .webm or .m4a",
+        "A song you deleted from storage can be downloaded again instead of staying marked as Downloaded"
     ]
 }
