@@ -1,5 +1,5 @@
 {
-    "version": "6.2.2",
+    "version": "6.2.4",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
-    "notes": "Settings > Updates: Check for updates and Current version tiles. In-app update from this repository. Merged upstream Spotube 6.2.0."
+    "notes": "- Update popup always comes back until you update (Later only closes it)\n- Checks again whenever you return to the app\n- Release notes are readable and shown as a list\n- New open and close animation for popups"
 }
