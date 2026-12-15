@@ -1,6 +1,5 @@
 {
     "version": "6.2.2",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
-    "sha256": "d00051931a4eb4cd2ce492768ba5527e3bdb7dd7225d12874ffda7fadd103fd6",
     "notes": "Settings > Updates: Check for updates and Current version tiles. In-app update from this repository. Merged upstream Spotube 6.2.0."
 }
