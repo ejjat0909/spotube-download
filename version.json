@@ -1,0 +1,6 @@
+{
+    "version": "6.2.1",
+    "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube_6.2.1.apk",
+    "sha256": "d659297b739597b7cab35db2beec50bdccafb8ec418204470165e06dd33d7353",
+    "notes": "Update checker and in-app update from this repository. Merged upstream Spotube 6.2.0 (equalizer, crossfade, audio output picker, local library). Playback and widget fixes."
+}
