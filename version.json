@@ -1,5 +1,10 @@
 {
     "version": "6.2.4",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
-    "notes": "- Update popup always comes back until you update (Later only closes it)\n- Checks again whenever you return to the app\n- Release notes are readable and shown as a list\n- New open and close animation for popups"
+    "notes": [
+        "Update popup always comes back until you update (Later only closes it)",
+        "Checks again whenever you return to the app",
+        "Release notes are readable and shown as a list",
+        "New open and close animation for popups"
+    ]
 }
