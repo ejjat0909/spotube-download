@@ -1,11 +1,9 @@
 {
-    "version": "6.2.9",
+    "version": "6.2.10",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
     "notes": [
-        "New in Settings > Support: send a feature request or bug report through a form inside the app",
-        "New in Settings > Support: see your requests and complaints and how they are going",
-        "The form closes by itself 10 seconds after you submit, unless you tap \u201cSubmit another response\u201d",
-        "The form no longer shows its web address, and it stays clear of the gesture bar and keyboard",
-        "New updates now show up in the app right after they are published, instead of after a few minutes"
+        "New: lyrics in the car. While Android Auto or CarPlay is connected, the line being sung shows on the Now Playing screen",
+        "New: a Lyrics list in Android Auto (top of the Now Playing tab) and CarPlay (Lyrics button on Now Playing), with the current line marked. In Android Auto, tap a line to jump to it",
+        "Fixed: the Country setting no longer defaults to Bangladesh. It follows your device's region until you choose one"
     ]
 }
