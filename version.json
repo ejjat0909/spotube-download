@@ -1,18 +1,7 @@
 {
-    "version": "6.3.0",
+    "version": "6.3.1",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
     "notes": [
-        "New: Lyrics widget. Make it taller and it shows the lyrics with the sung line enlarged in your theme's colour; lines glide up as the song plays and you can tap a line to jump to it. Small, it is the normal player",
-        "New: the Now Playing widget follows your theme, including its card, font, colours and buttons",
-        "New: Group Jam is a shared song list. Everyone adds songs, each person plays at their own pace and you can see who added what. Everyone in a room needs this version",
-        "New: Jam co-hosts can remove songs and people, and a leaving host can choose the next host (the choice needs an updated Jam server)",
-        "New: open music files with Spotube from your phone's Open with menu",
-        "New: the first-run screen offers Log in with Spotify and Log in with YouTube Music; the home bar and an in-a-room banner show before you set up a plugin",
-        "New: Settings > Group Jam has a Join room item",
-        "Improved: scroll the lyrics in the app and playback jumps to the line you stop on",
-        "Improved: the login webview shows the page title instead of the address",
-        "Improved: download format names show the codec (M4A (AAC), WebM (Opus))",
-        "Fixed: play/pause on the Lyrics widget no longer redraws the lyrics",
-        "Fixed: Threads and Patreon icons show in light mode"
+        "Fixed: tapping the view count next to the artist name (for example 1M views) no longer opens an error page"
     ]
 }
