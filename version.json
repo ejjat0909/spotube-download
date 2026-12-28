@@ -1,7 +1,15 @@
 {
-    "version": "6.3.1",
+    "version": "6.3.2",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
     "notes": [
-        "Fixed: tapping the view count next to the artist name (for example 1M views) no longer opens an error page"
+        "Playlists, albums and liked songs show the right Play or Pause button, and Play starts them even while a song from search is on",
+        "Paste a YouTube or YouTube Music link in search to play it",
+        "The YouTube Music plugin is now built into the app",
+        "Search, lyrics and the heart button keep working after the app was idle for a long time",
+        "Some YouTube Music playlists no longer show \"No tracks found\" when you are logged in",
+        "The down arrow on the lyrics page works again",
+        "A message says why when a song can't be liked or a playlist can't be played",
+        "Better players and search, listening history and video canvas",
+        "New changelog under Settings"
     ]
 }
