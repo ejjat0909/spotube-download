@@ -1,7 +1,8 @@
 {
-    "version": "6.3.2",
+    "version": "6.3.3",
     "url": "https://raw.githubusercontent.com/ejjat0909/spotube-download/main/spotube.apk",
     "notes": [
+        "This update prepares the app for the new way updates are delivered. The next version is offered right after it",
         "Playlists, albums and liked songs show the right Play or Pause button, and Play starts them even while a song from search is on",
         "Paste a YouTube or YouTube Music link in search to play it",
         "The YouTube Music plugin is now built into the app",
