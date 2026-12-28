@@ -1,0 +1,8 @@
+{
+    "version": "6.3.4",
+    "url": "https://github.com/ejjat0909/spotube-download/releases/download/v6.3.4/Spotube-6.3.4.apk",
+    "sha256": "5088e695511cc8d035914d02b121856300489db3522288c4bcfdc6dd0b2c2dff",
+    "notes": [
+        "Updates are now downloaded from GitHub Releases"
+    ]
+}
