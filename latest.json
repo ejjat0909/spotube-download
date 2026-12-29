@@ -1,8 +1,12 @@
 {
-    "version": "6.3.4",
-    "url": "https://github.com/ejjat0909/spotube-download/releases/download/v6.3.4/Spotube-6.3.4.apk",
-    "sha256": "5088e695511cc8d035914d02b121856300489db3522288c4bcfdc6dd0b2c2dff",
+    "version": "6.4.0",
+    "url": "https://github.com/ejjat0909/spotube-download/releases/download/v6.4.0/Spotube-6.4.0.apk",
+    "sha256": "02188fb95246ec4cc0905ca34dd95a4b5479e8e80a0ca7b6f0efe2d97a1de5ad",
     "notes": [
-        "Updates are now downloaded from GitHub Releases"
+        "Downloaded songs now keep their lyrics and cover, so they show offline",
+        "Lyrics on the lock screen and notification (switch in the lyrics options)",
+        "Download progress bar, and fewer refused downloads",
+        "Downloaded songs appear in local files straight away, with the mini player",
+        "Play buttons switch to Pause correctly, also after adding to the queue"
     ]
 }
