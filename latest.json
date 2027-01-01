@@ -1,12 +1,8 @@
 {
-    "version": "6.4.0",
-    "url": "https://github.com/ejjat0909/spotube-download/releases/download/v6.4.0/Spotube-6.4.0.apk",
-    "sha256": "02188fb95246ec4cc0905ca34dd95a4b5479e8e80a0ca7b6f0efe2d97a1de5ad",
+    "version": "6.4.1",
+    "url": "https://github.com/ejjat0909/spotube-download/releases/download/v6.4.1/Spotube-6.4.1.apk",
+    "sha256": "4177190d8ed1a3f96cd56ed034a3a60b830317a3051e9cb0d1d684c1733308b5",
     "notes": [
-        "Downloaded songs now keep their lyrics and cover, so they show offline",
-        "Lyrics on the lock screen and notification (switch in the lyrics options)",
-        "Download progress bar, and fewer refused downloads",
-        "Downloaded songs appear in local files straight away, with the mini player",
-        "Play buttons switch to Pause correctly, also after adding to the queue"
+        "Music started by your car or Bluetooth player now gets quieter while navigation speaks and then returns to normal, instead of going silent"
     ]
 }
